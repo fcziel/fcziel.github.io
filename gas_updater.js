@@ -60,7 +60,7 @@ function onFormSubmit(e) {
     }
   } catch (err) {
     // エラーをメールで通知
-    MailApp.sendEmail('zeinokada@gmail.com', '[FC ZIEL] サイト更新エラー', err.toString());
+    MailApp.sendEmail(Session.getEffectiveUser().getEmail(), '[FC ZIEL] サイト更新エラー', err.toString());
   }
 }
 

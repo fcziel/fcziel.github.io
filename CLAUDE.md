@@ -54,7 +54,7 @@ fcziel.github.io/
 - ユニフォーム：1st=金、2nd=白
 - 代表：新山
 - 平均年齢：35歳
-- 問い合わせ：Googleフォーム → zeinokada@gmail.com に通知
+- 問い合わせ：Googleフォーム → 管理者のGmailに通知
 
 ## デザインルール
 
