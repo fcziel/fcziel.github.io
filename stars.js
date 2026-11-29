@@ -117,6 +117,29 @@
     ctx.restore();
   }
 
+  // テロップ：canvas の data-ticker 属性の文字を右から左へ流す（属性を消せば非表示）
+  const ticker = { text: canvas.dataset.ticker || '', x: null };
+
+  function drawTicker() {
+    const size = Math.max(18, Math.min(40, canvas.height * 0.055));
+    ctx.save();
+    ctx.font = `900 ${size}px "Hiragino Kaku Gothic ProN", Meiryo, sans-serif`;
+    ctx.textBaseline = 'middle';
+    const w = ctx.measureText(ticker.text).width;
+    if (ticker.x === null || ticker.x < -w) ticker.x = canvas.width + 40;
+    const y = canvas.height * 0.86;
+    ctx.lineJoin = 'round';
+    ctx.lineWidth = size * 0.14;
+    ctx.strokeStyle = 'rgba(13,17,23,0.85)';
+    ctx.strokeText(ticker.text, ticker.x, y);
+    ctx.shadowColor = 'rgba(255,200,40,1)';
+    ctx.shadowBlur = size * 0.5;
+    ctx.fillStyle = '#FFD54A';
+    ctx.fillText(ticker.text, ticker.x, y);
+    ctx.restore();
+    ticker.x -= 1.6;
+  }
+
   function draw() {
     ctx.clearRect(0, 0, canvas.width, canvas.height);
     const t = Date.now() / 1000;
@@ -151,6 +174,8 @@
       s.x += s.vx; s.y += s.vy;
       s.life -= 0.022;
     });
+
+    if (ticker.text) drawTicker();
 
     balls = balls.filter(b => b.x > -100 && b.x < canvas.width + 100);
     balls.forEach(b => {
