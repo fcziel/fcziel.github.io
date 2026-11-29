@@ -41,7 +41,7 @@
     gtag('config', 'G-9GGPW8HF98');
   </script>
 </head>
-<!-- 募集モード切り替え: data-recruit-mode を "gk"（GK限定募集）・"all"（全ポジション募集）・"closed"（募集停止）に変更するだけで表示が切り替わります -->
+<!-- 募集停止中（2026-11-29）：GK限定／全ポジション募集用の表示部品は削除済み。再開時はコミット fbb1065 以前の版を参照 -->
 <body data-recruit-mode="closed">
 
   <!-- Navigation -->
@@ -74,18 +74,9 @@
       <h1 class="hero-en">FC ZIEL</h1>
       <p class="hero-tagline" data-i18n-html="hero-tagline">東京都北区で試合をメインに活動する、<br>アットホームな社会人サッカーチーム</p>
 
-      <!-- ▼▼▼ GK限定募集モード ▼▼▼ -->
-      <span class="hero-badge recruit-gk-only" data-i18n="hero-badge">🧤 現在GKのみ募集中</span>
-      <!-- ▲▲▲ GK限定募集モードここまで ▲▲▲ -->
-      <!-- ▼▼▼ 全ポジション募集モード ▼▼▼ -->
-      <span class="hero-badge recruit-all-only">⚽ メンバー随時募集中</span>
-      <!-- ▲▲▲ 全ポジション募集モードここまで ▲▲▲ -->
-      <!-- ▼▼▼ 募集停止モード ▼▼▼ -->
-      <span class="hero-badge recruit-closed-only">⚽ メンバー募集は現在停止中です</span>
-      <!-- ▲▲▲ 募集停止モードここまで ▲▲▲ -->
+      <span class="hero-badge">⚽ メンバー募集は現在停止中です</span>
 
       <div class="hero-btns">
-        <a href="join.html" class="btn btn-gold recruit-all-only">参加する</a>
         <a href="results.html" class="btn btn-outline" data-i18n="btn-results">試合結果を見る</a>
       </div>
     </div>
@@ -105,15 +96,7 @@
       <span class="stat-num" data-i18n="stat-league">北区社会人リーグ</span>
       <span class="stat-label"><span style="background:rgba(255,255,255,0.15);color:#fff;padding:0.1rem 0.6rem;border-radius:2rem;font-size:0.68rem;font-weight:700;letter-spacing:0.05em">2部</span></span>
     </div>
-    <div class="stat recruit-gk-only">
-      <span class="stat-num" data-i18n="stat-exp">GK</span>
-      <span class="stat-label" data-i18n="stat-exp-label">募集中</span>
-    </div>
-    <div class="stat recruit-all-only">
-      <span class="stat-num">経験者</span>
-      <span class="stat-label">大歓迎</span>
-    </div>
-    <div class="stat recruit-closed-only">
+    <div class="stat">
       <span class="stat-num">1989年</span>
       <span class="stat-label">設立</span>
     </div>
@@ -268,9 +251,7 @@
             </div>
             <div class="detail-item">
               <em data-i18n="detail-qual">参加資格</em>
-              <strong class="recruit-gk-only" data-i18n="detail-qual-val">現在GKのみ募集中（球技経験者歓迎）</strong>
-              <strong class="recruit-all-only">経験・未経験問わず歓迎</strong>
-              <strong class="recruit-closed-only">現在メンバー募集は停止中</strong>
+              <strong>現在メンバー募集は停止中</strong>
             </div>
           </div>
         </div>
@@ -289,14 +270,6 @@
   </div>
   <div class="gold-line"></div>
 
-  <!-- ▼▼▼ 全ポジション募集モード: Join CTA（GK限定モードでは非表示） ▼▼▼ -->
-  <div class="cta-banner recruit-all-only">
-    <span class="section-eyebrow">Join Us</span>
-    <h2 class="section-title">一緒にグラウンドへ出よう</h2>
-    <p>サッカー経験者はもちろん、未経験者も大歓迎！年齢・ポジション問いません。<br>まずはお気軽に問い合わせください。</p>
-    <a href="join.html" class="btn btn-gold">メンバー募集ページへ</a>
-  </div>
-  <!-- ▲▲▲ 全ポジション募集モードここまで ▲▲▲ -->
 
   <!-- Recruit Popup -->
   <div class="popup-overlay" id="recruitPopup">
@@ -358,33 +331,10 @@
         </div>
       </div>
 
-      <!-- ▼▼▼ 全ポジション募集モードのみ表示 ▼▼▼ -->
-      <div class="recruit-all-only">
-        <div class="popup-divider"></div>
-        <span class="popup-recruit-label">メンバー募集</span>
-        <p class="popup-title-line"><span class="popup-ball">⚽</span><span class="popup-title">一緒に蹴ろう！</span></p>
-        <p class="popup-sub">FC ZIEL — TOKYO KITA-KU</p>
-        <div class="popup-divider"></div>
-        <p class="popup-text"><strong>経験者・未経験者</strong>どなたでも大歓迎。月1回程度、北区で一緒に試合をしませんか？</p>
-        <a href="join.html" class="popup-btn">問い合わせはこちら</a>
-      </div>
-      <!-- ▲▲▲ 全ポジション募集モードここまで ▲▲▲ -->
 
       <button class="popup-later" onclick="closePopup()" data-i18n="popup-later" style="margin-top:0.8rem">閉じる</button>
     </div>
   </div>
-
-  <!-- Floating CTA -->
-  <a href="join.html" class="float-cta recruit-open-only">
-    <span class="float-cta-icon recruit-gk-only">🧤</span>
-    <span class="float-cta-icon recruit-all-only">⚽</span>
-    <div class="float-cta-inner">
-      <span class="recruit-gk-only" data-i18n="float-cta">GK募集中</span>
-      <span class="recruit-all-only">メンバー募集</span>
-      <small class="recruit-gk-only" data-i18n="float-cta-sub">詳しくはこちら →</small>
-      <small class="recruit-all-only">ご質問はこちら →</small>
-    </div>
-  </a>
 
   <script src="stars.js?v=20261129"></script>
   <script>
