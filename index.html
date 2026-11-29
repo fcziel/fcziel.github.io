@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>FC ZIEL（ツイール）｜東京都北区の社会人サッカーチーム</title>
-  <meta name="description" content="東京都北区の社会人サッカーチームFC ZIEL（ツイール）。未経験者・初心者歓迎。北区社会人サッカーリーグ参加。赤羽・北区エリアで月1回程度（日曜）活動。メンバー随時募集中！">
+  <meta name="description" content="東京都北区の社会人サッカーチームFC ZIEL（ツイール）。未経験者・初心者歓迎。北区社会人サッカーリーグ参加。赤羽・北区エリアで月1回程度（日曜）活動。見学のお問い合わせはお気軽に。">
   <meta name="keywords" content="社会人サッカー,北区,東京,FC ZIEL,ツイール,赤羽,サッカーチーム,メンバー募集,北区社会人リーグ,未経験者歓迎,初心者,サッカー北区">
   <meta property="og:title" content="FC ZIEL｜東京都北区の社会人サッカーチーム・メンバー募集">
   <meta property="og:description" content="未経験者・初心者歓迎！北区で月1回サッカー。見学だけでもOK。">
@@ -41,8 +41,8 @@
     gtag('config', 'G-9GGPW8HF98');
   </script>
 </head>
-<!-- 募集モード切り替え: data-recruit-mode を "gk"（GK限定募集）または "all"（全ポジション募集）に変更するだけで表示が切り替わります -->
-<body data-recruit-mode="gk">
+<!-- 募集モード切り替え: data-recruit-mode を "gk"（GK限定募集）・"all"（全ポジション募集）・"closed"（募集停止）に変更するだけで表示が切り替わります -->
+<body data-recruit-mode="closed">
 
   <!-- Navigation -->
   <nav class="nav">
@@ -80,6 +80,9 @@
       <!-- ▼▼▼ 全ポジション募集モード ▼▼▼ -->
       <span class="hero-badge recruit-all-only">⚽ メンバー随時募集中</span>
       <!-- ▲▲▲ 全ポジション募集モードここまで ▲▲▲ -->
+      <!-- ▼▼▼ 募集停止モード ▼▼▼ -->
+      <span class="hero-badge recruit-closed-only">⚽ メンバー募集は現在停止中です</span>
+      <!-- ▲▲▲ 募集停止モードここまで ▲▲▲ -->
 
       <div class="hero-btns">
         <a href="join.html" class="btn btn-gold recruit-all-only">参加する</a>
@@ -110,6 +113,10 @@
       <span class="stat-num">経験者</span>
       <span class="stat-label">大歓迎</span>
     </div>
+    <div class="stat recruit-closed-only">
+      <span class="stat-num">1989年</span>
+      <span class="stat-label">設立</span>
+    </div>
   </div>
 
   <!-- お知らせ -->
@@ -119,6 +126,20 @@
       <h2 class="section-title" data-i18n-html="news-title">お知らせ・<span>試合日程</span></h2>
       <div class="news-list">
         <!-- NEWS_INSERT -->
+
+        <div class="news-item news-info">
+          <span class="news-tag tag-info" data-i18n="tag-info">お知らせ</span>
+          <span class="news-date">11/29</span>
+          <span class="news-body">🧤 GKのヤマタツさん、MFの吉川さんが新加入しました！これに伴い、GK募集は終了しました。現在メンバー募集は停止しております。</span>
+        </div>
+
+        <div class="news-item news-result">
+          <span class="news-tag tag-result" data-i18n="tag-result">結果</span>
+          <span class="news-date">11/23（月祝）</span>
+          <span class="news-body">2部A　<strong>FC ZIEL vs 税理士</strong>　@ 赤羽スポーツの森
+            <span class="news-score loss">0 - 3 ●</span>　今季の全日程が終了しました。応援ありがとうございました！
+          </span>
+        </div>
 
         <div class="news-item news-result">
           <span class="news-tag tag-result" data-i18n="tag-result">結果</span>
@@ -247,6 +268,7 @@
               <em data-i18n="detail-qual">参加資格</em>
               <strong class="recruit-gk-only" data-i18n="detail-qual-val">現在GKのみ募集中（球技経験者歓迎）</strong>
               <strong class="recruit-all-only">経験・未経験問わず歓迎</strong>
+              <strong class="recruit-closed-only">現在メンバー募集は停止中</strong>
             </div>
           </div>
         </div>
@@ -283,6 +305,14 @@
       <div class="popup-section">
         <span class="popup-section-label" data-i18n="popup-news-label">📢 お知らせ</span>
         <div class="popup-news">
+          <div class="popup-news-item">
+            <span class="popup-news-tag tag-info" data-i18n="tag-info">お知らせ</span>
+            <span>11/29　GKヤマタツさん・MF吉川さんが新加入！メンバー募集は現在停止中です</span>
+          </div>
+          <div class="popup-news-item">
+            <span class="popup-news-tag tag-result" data-i18n="tag-result">結果</span>
+            <span>11/23（月祝） FC ZIEL vs 税理士　<span class="loss">0 - 3 ●</span>　今季全日程終了</span>
+          </div>
           <div class="popup-news-item">
             <span class="popup-news-tag tag-result" data-i18n="tag-result">結果</span>
             <span>10/11（日） FC ZIEL vs リザーブ　<span class="draw">1 - 1 △</span>　今期初の勝点！</span>
@@ -339,7 +369,7 @@
   </div>
 
   <!-- Floating CTA -->
-  <a href="join.html" class="float-cta">
+  <a href="join.html" class="float-cta recruit-open-only">
     <span class="float-cta-icon recruit-gk-only">🧤</span>
     <span class="float-cta-icon recruit-all-only">⚽</span>
     <div class="float-cta-inner">
