@@ -604,10 +604,23 @@
       });
     }
 
+    // お知らせ・ポップアップは表示中のものから新しい順に最新5件だけ表示
+    const NEWS_LIMIT = 5;
+    function limitNews() {
+      ['.news-list .news-item', '.popup-news .popup-news-item'].forEach(sel => {
+        let shown = 0;
+        document.querySelectorAll(sel).forEach(el => {
+          if (el.style.display === 'none') return;
+          if (++shown > NEWS_LIMIT) el.style.display = 'none';
+        });
+      });
+    }
+
     window.addEventListener('DOMContentLoaded', function() {
       const saved = localStorage.getItem('fcziel-lang');
       if (saved && i18n[saved]) setLang(saved);
       hideExpiredUpcoming();
+      limitNews();
       if (!sessionStorage.getItem('popupDone')) {
         setTimeout(function() {
           document.getElementById('recruitPopup').classList.add('active');
